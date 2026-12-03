@@ -36,7 +36,6 @@ h1
     text-align: left
     font-size: $step-4
     @include media-breakpoint-up(desktop)
-        text-align: center
         font-size: $step-5
 .posts__page h1
     font-size: $step-4
@@ -56,6 +55,10 @@ h2
     font-variation-settings: "wdth" 80, "wght" 40
     font-weight: 400
     letter-spacing: -0.05rem !important
+
+.page__home h1 
+    @include media-breakpoint-up(desktop)
+        text-align: center
 .page__home h2 
     font-size: $step-3
 a, link
