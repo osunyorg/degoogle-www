@@ -6,24 +6,4 @@ contents_reading_time:
   text: >-
     less than a minute
 contents:
-  - kind: block
-    template: title
-    title: >-
-      Test
-    slug: >-
-      test
-    ranks:
-      base: 2
-      self: 2
-    top:
-      active: true
-      title: 
-        value: >-
-          Test
-        heading: 2
-
-    data:
-      layout: classic
-
-
 
