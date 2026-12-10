@@ -5,7 +5,6 @@ allowed_domains:
   - "*.osuny.org"
   - "osuny.s3.fr-par.scw.cloud"
   - "tile.openstreetmap.org"
-  - "inv.nadeko.net"
   - "tubefree.org"
   - "my.liberaforms.org"
   - "app.keila.io"
