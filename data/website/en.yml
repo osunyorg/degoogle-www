@@ -1,6 +1,6 @@
 default:
   shared_image:
-    id: c50552e0-2fd9-4852-ba6f-00aa243d8ff0
+    id: ba65ae20-0039-441a-8130-9e9b662cc942
 contents_reading_time:
   seconds: 0
   text: >-
